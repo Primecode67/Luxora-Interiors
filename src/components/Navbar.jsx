@@ -6,6 +6,7 @@ const links = [
   ['/', 'Home'],
   ['/about', 'About'],
   ['/services', 'Services'],
+  ['/register', 'Register'],
   ['/projects', 'Projects'],
   ['/contact', 'Contact'],
 ]

@@ -1,17 +1,15 @@
-import { Link } from 'react-router-dom'
-
-export default function ServiceCard({ service, index }) {
+export default function ServiceCard({ service, index, active, onSelect }) {
   return (
-    <article className="service-card reveal">
-      <div className="service-card-image image-reveal">
-        <img src={service.image} alt={service.title} />
-        <span>{String(index + 1).padStart(2, '0')}</span>
-      </div>
-      <div className="service-card-copy">
-        <h3>{service.title}</h3>
-        <p>{service.short}</p>
-        <Link to="/contact" className="text-link">Enquire <span>&rarr;</span></Link>
-      </div>
-    </article>
+    <button
+      className={`service-selector${active ? ' is-active' : ''}`}
+      type="button"
+      aria-pressed={active}
+      onMouseEnter={onSelect}
+      onFocus={onSelect}
+      onClick={onSelect}
+    >
+      <span className="service-selector-number">{String(index + 1).padStart(2, '0')}</span>
+      <span className="service-selector-title">{service.title}</span>
+    </button>
   )
 }

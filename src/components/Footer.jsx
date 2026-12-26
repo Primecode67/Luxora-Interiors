@@ -15,14 +15,15 @@ export default function Footer() {
           <h3>Explore</h3>
           <Link to="/about">About</Link>
           <Link to="/services">Services</Link>
+          <Link to="/register">Register</Link>
           <Link to="/projects">Projects</Link>
           <Link to="/contact">Contact</Link>
         </div>
         <div>
-          <h3>Visit</h3>
-          <p>18 Berkeley Square<br />London, W1J 6BD</p>
-          <a href="tel:+442079460185">+44 (0)20 7946 0185</a>
-          <a href="mailto:studio@luxora-interiors.com">studio@luxora-interiors.com</a>
+          <h3>Contact</h3>
+          <a href="tel:+2349036306466">09036306466</a>
+          <a href="https://wa.me/2349036306466" target="_blank" rel="noreferrer">WhatsApp: +234 903 630 6466</a>
+          <a href="mailto:udochukwukulume2007@gmail.com">udochukwukulume2007@gmail.com</a>
         </div>
         <div>
           <h3>Follow</h3>
